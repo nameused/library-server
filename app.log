@@ -1,0 +1,48 @@
+nohup: ignoring input
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.5)
+
+2025-11-21T04:15:22.109Z  INFO 75781 --- [           main] c.e.library.LibraryServerApplication     : Starting LibraryServerApplication v0.0.1-SNAPSHOT using Java 21.0.9 with PID 75781 (/workspaces/library-server/target/library-server-0.0.1-SNAPSHOT.jar started by codespace in /workspaces/library-server)
+2025-11-21T04:15:22.111Z  INFO 75781 --- [           main] c.e.library.LibraryServerApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-11-21T04:15:24.938Z  INFO 75781 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-11-21T04:15:24.970Z  INFO 75781 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-21T04:15:24.976Z  INFO 75781 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-11-21T04:15:25.224Z  INFO 75781 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-21T04:15:25.229Z  INFO 75781 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2993 ms
+2025-11-21T04:15:25.553Z  INFO 75781 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-21T04:15:26.404Z  INFO 75781 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@470a9030
+2025-11-21T04:15:26.407Z  INFO 75781 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Initialization Sequence datacenterId:0 workerId:2
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.4 
+2025-11-21T04:15:27.589Z  WARN 75781 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 8172dea9-d2c0-403c-a52e-11e31a67ab5f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-11-21T04:15:28.336Z  INFO 75781 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6a0cbc6f, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@67110f71, org.springframework.security.web.context.SecurityContextHolderFilter@15f2eda3, org.springframework.security.web.header.HeaderWriterFilter@680d4a6a, org.springframework.web.filter.CorsFilter@6f89292e, org.springframework.security.web.authentication.logout.LogoutFilter@7d070ef5, com.example.library.security.JwtFilter@4c37b5b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4d7aaca2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@62566842, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@20749d9, org.springframework.security.web.session.SessionManagementFilter@418c020b, org.springframework.security.web.access.ExceptionTranslationFilter@7048535f, org.springframework.security.web.access.intercept.AuthorizationFilter@342726f1]
+2025-11-21T04:15:28.668Z  INFO 75781 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-11-21T04:15:28.685Z  INFO 75781 --- [           main] c.e.library.LibraryServerApplication     : Started LibraryServerApplication in 7.493 seconds (process running for 8.309)
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@16872c4d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1649884294 wrapping com.mysql.cj.jdbc.ConnectionImpl@470a9030] will not be managed by Spring
+==>  Preparing: SELECT id,username,password,name,role FROM users WHERE (username = ?)
+==> Parameters: admin(String)
+<==    Columns: id, username, password, name, role
+<==        Row: 1991710436482904066, admin, $2a$10$5N1FWJI.P.zBuNZSbL2EV.6B3gC2Gw3SFH1XPp3UqFS.BNp6siMCW, 系统管理员, ADMIN
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@16872c4d]
+2025-11-21T04:15:54.019Z  INFO 75781 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-21T04:15:54.020Z  INFO 75781 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-21T04:15:54.021Z  INFO 75781 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-21T04:15:54.664Z  INFO 75781 --- [nio-8080-exec-1] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 579 ms
